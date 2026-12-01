@@ -36,6 +36,17 @@ git push origin --delete feature/<...>
 **[`CLAUDE.md`](./CLAUDE.md)** に集約しています。PR を出す前に一読してください
 （本ファイルはその要約であり、齟齬がある場合は `CLAUDE.md` を正とします）。
 
+## ローカルでパッケージを公開する順
+
+ワークスペースの依存に合わせて、次の順でビルドしてから公開する。
+
+1. `@forecast-manifesto/solver`
+2. `@forecast-manifesto/clv` と `@forecast-manifesto/dirichlet`（どちらも solver の後。互いには依存しない）
+3. `@forecast-manifesto/validate`（solver と clv の後）
+4. `@forecast-manifesto/cli`（最後）
+
+`@forecast-manifesto/sbg`、`@forecast-manifesto/memory`、`@forecast-manifesto/price` は他のワークスペースパッケージに依存しない。cli より前なら、いつ公開してもよい。
+
 ## コミットメッセージ
 
 [Conventional Commits](https://www.conventionalcommits.org/) 形式を推奨：
