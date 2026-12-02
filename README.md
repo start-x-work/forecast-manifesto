@@ -257,7 +257,7 @@ Van Westendorp (1976) の4交点。業界別の価格調整係数・弾力性の
 | `vanWestendorp(responses)` | IPP / OPP / PMC / PME |
 | `priceAdjustmentFromRelative(observed, reference, elasticity)` | 公開可能な価格調整乗数（実係数は非公開） |
 
-Branding-OS が想起・価格・顧客資産・市場構造を診断の言葉に言い換えている対応表：[docs/13](./docs/13-branding-os.md)。
+ブランド資産診断が想起・価格・顧客資産・市場構造を診断の言葉に言い換えている対応表：[docs/13](./docs/13-branding-os.md)。
 
 ## CLI：`@forecast-manifesto/cli`
 
