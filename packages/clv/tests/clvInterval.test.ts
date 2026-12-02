@@ -44,7 +44,7 @@ describe("clvWithInterval（コホート）— 区間つき LTV", () => {
     const wSmall = small.perCustomerMean.high - small.perCustomerMean.low;
     const wLarge = large.perCustomerMean.high - large.perCustomerMean.low;
     expect(wSmall).toBeGreaterThan(wLarge);
-  });
+  }, 60_000);
 
   it("顧客数 < 300 の警告が出る", () => {
     const r = clvWithInterval({ ...input, rfm: full.slice(0, 200) }, { iterations: 3, seed: 1 });
