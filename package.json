@@ -5,6 +5,9 @@
   "description": "需要予測の意思決定構造を、編集可能な素材として公開する（OSS）。",
   "license": "Apache-2.0",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/start-x-work/forecast-manifesto.git"
